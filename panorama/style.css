@@ -24,19 +24,16 @@ button {
 
 .link {
     font-size: x-large;
-}
-
-header {
-    margin: auto;
-    padding: 2vh;
-    display: flex;
-    justify-content: space-between;
+    position: absolute;
+    x: 30px;
+    y: 30px;
+    z-index: 2  ;
 }
 
 /* Panorama */
 #viewer {
     width: 100%;
-    height: calc(100vh - 54px);
+    height: 100vh;
 }
 
 .marker {

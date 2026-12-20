@@ -23,68 +23,77 @@ const czech = {
     loadError: "Panorama se nepodařilo načíst",
 };
 
+// Stations generated code and assets rendered from https://k155cvut.github.io/ydpd/../assets/panorama/cviceni12/panorama/
 const stations = [
     {
-        id: "kostel",
-        panorama: "../assets/panorama/p1_kostel.jpg",
-        name: "Před kostelem",
-        map: { x: 320, y: 400 },
-        caption: "Náměstí před kostelem sv. Bartoloměje",
+        id: "station1",
+        panorama: "../assets/panorama/station1.jpg",
+        thumbnail: "../assets/panorama/station1_thumbnail.jpg",
+        name: "station1",
+        map: { x: 471, y: 292 },
         links: [
-            { nodeId: "park", position: { yaw: "16deg", pitch: "0deg" } },
-            { nodeId: "breh", position: { yaw: "253deg", pitch: "0deg" } },
-        ],
-        markers: [
-            {
-                id: "kostel",
-                position: { yaw: "3deg", pitch: "7deg" },
-                html: "<span class=\"marker\">i</span>",
-                anchor: "center center",
-                tooltip: "Kostel sv. Bartoloměje",
-                content: "<h2>Kostel sv. Bartoloměje</h2>" +
-                            "<p>Podle dostupných pramenů postaven roku 1277, v roce 1530 pozdně goticky přestavěn. " +
-                            "Věž byla přestavěna roku 1870, interiér je barokní.</p>" +
-                            "<img src=\"../assets/panorama/kostel_letecky.jpg\" style=\"width:100%\">",
-            },
-            {
-                id: "vez",
-                position: { yaw: "7deg", pitch: "30deg" },
-                html: "<span class=\"marker\">i</span>",
-                anchor: "center center",
-                tooltip: "Věž kostela – přestavěna roku 1870",
-            },
-            {
-                id: "presbytar",
-                position: { yaw: "20deg", pitch: "5deg" },
-                html: "<span class=\"marker\">i</span>",
-                anchor: "center center",
-                tooltip: "Presbytář – východní část kostela s hlavním oltářem",
-            },
+            { nodeId: "station2", position: { yaw: "328deg", pitch: "0deg" } },
+            { nodeId: "station6", position: { yaw: "240deg", pitch: "0deg" } },
         ],
     },
     {
-        id: "park",
-        panorama: "../assets/panorama/p2_park.jpg",
-        name: "Park s rybníčkem",
-        map: { x: 370, y: 230 },
-        caption: "Park na náměstí",
+        id: "station2",
+        panorama: "../assets/panorama/station2.jpg",
+        thumbnail: "../assets/panorama/station2_thumbnail.jpg",
+        name: "station2",
+        map: { x: 420, y: 209 },
         links: [
-            { nodeId: "kostel", position: { yaw: "196deg", pitch: "0deg" } },
-            { nodeId: "breh", position: { yaw: "217deg", pitch: "0deg" } },
+            { nodeId: "station3", position: { yaw: "273deg", pitch: "0deg" } },
+            { nodeId: "station1", position: { yaw: "148deg", pitch: "0deg" } },
         ],
     },
     {
-        id: "breh",
-        panorama: "../assets/panorama/p3_breh.jpg",
-        name: "Břeh Lipna",
-        map: { x: 220, y: 430 },
-        caption: "Pod kostelem na břehu Lipenské nádrže",
+        id: "station3",
+        panorama: "../assets/panorama/station3.jpg",
+        thumbnail: "../assets/panorama/station3_thumbnail.jpg",
+        name: "station3",
+        map: { x: 330, y: 205 },
         links: [
-            { nodeId: "kostel", position: { yaw: "73deg", pitch: "0deg" } },
-            { nodeId: "park", position: { yaw: "37deg", pitch: "0deg" } },
+            { nodeId: "station2", position: { yaw: "93deg", pitch: "0deg" } },
+            { nodeId: "station4", position: { yaw: "248deg", pitch: "0deg" } },
+            { nodeId: "station5", position: { yaw: "198deg", pitch: "0deg" } },
         ],
     },
-]
+    {
+        id: "station4",
+        panorama: "../assets/panorama/station4.jpg",
+        thumbnail: "../assets/panorama/station4_thumbnail.jpg",
+        name: "station4",
+        map: { x: 288, y: 221 },
+        links: [
+            { nodeId: "station3", position: { yaw: "68deg", pitch: "0deg" } },
+            { nodeId: "station5", position: { yaw: "151deg", pitch: "0deg" } },
+        ],
+    },
+    {
+        id: "station5",
+        panorama: "../assets/panorama/station5.jpg",
+        thumbnail: "../assets/panorama/station5_thumbnail.jpg",
+        name: "station5",
+        map: { x: 311, y: 262 },
+        links: [
+            { nodeId: "station3", position: { yaw: "18deg", pitch: "0deg" } },
+            { nodeId: "station4", position: { yaw: "331deg", pitch: "0deg" } },
+            { nodeId: "station6", position: { yaw: "119deg", pitch: "0deg" } },
+        ],
+    },
+    {
+        id: "station6",
+        panorama: "../assets/panorama/station6.jpg",
+        thumbnail: "../assets/panorama/station6_thumbnail.jpg",
+        name: "station6",
+        map: { x: 418, y: 323 },
+        links: [
+            { nodeId: "station5", position: { yaw: "299deg", pitch: "0deg" } },
+            { nodeId: "station1", position: { yaw: "60deg", pitch: "0deg" } },
+        ],
+    },
+];
 
 const viewer = new Viewer({
     container: "viewer",
@@ -100,9 +109,9 @@ const viewer = new Viewer({
         [VirtualTourPlugin, {
             positionMode: "manual",
             renderMode: "3d",
-            map: { imageUrl: "../assets/panorama/mapa.jpg" },
+            map: { imageUrl: "../assets/panorama/mapa.jpg", size: { width: 1024, height: 1024 } },
             nodes: stations,
-            startNodeId: "kostel",
+            startNodeId: "station1",
         }],
     ],
 });
