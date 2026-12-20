@@ -12,7 +12,7 @@ model.addEventListener("click", (udalost) => {
 
 document.querySelectorAll(".label").forEach((label) => {
     label.addEventListener("click", () => {
-        info.textContent = label.textContent + ": " + label.dataset.info;
+        info.textContent = label.dataset.info;
         model.cameraTarget = label.dataset.position;
     })
 });

@@ -12,6 +12,12 @@ h1, h2, p, ul, button {
     justify-content: center;
 }
 
+p, ul {
+    padding: 2vh;
+    margin: auto;
+    width: 60%;
+}
+
 button {
     background-color: rgba(58, 203, 255, 0.75);
     border: 1px solid #156570;
@@ -29,11 +35,13 @@ button {
     margin: auto;
     padding: 2vh;
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
+    gap: 2vh;
+    align-items: center;
 }
 
 img {
-    max-width: 30%;
+    max-width: 80%;
     box-shadow: .25vh .25vh .125vh #414141;
     transition: transform 0.3s, box-shadow 0.3s;
 }
@@ -43,16 +51,16 @@ img:hover {
     transform: scale(1.05);
 }
 
-@media (max-width: 768px) {
-  #image-section {
-    flex-direction: column;
-    align-items: center;
-    gap: 2vh;
-  }
+#logo {
+    display: block;
+    margin: 2vh auto 0;
+    max-width: 10%;
+    box-shadow: none;
+    transition: none;
+}
 
-  img {
-    max-width: 80%;
-  }
+#logo:hover {
+    transform: none;
 }
 
 model-viewer {
