@@ -1,8 +1,7 @@
-const model = document.querySelector("#kostel");
+const model = document.querySelector("#model");
 const info = document.querySelector("#info");
 
-// Pomocník pro popisky: po kliknutí do modelu vypíše do konzole souřadnice bodu.
-// Konzoli otevřeme klávesou F12 (záložka Console).
+// Debug
 model.addEventListener("click", (udalost) => {
     const bod = model.positionAndNormalFromPoint(udalost.clientX, udalost.clientY);
     if (bod) {
@@ -11,23 +10,23 @@ model.addEventListener("click", (udalost) => {
     }
 });
 
-document.querySelectorAll(".popisek").forEach((popisek) => {
-    popisek.addEventListener("click", () => {
-        info.textContent = popisek.textContent + ": " + popisek.dataset.info;
-        model.cameraTarget = popisek.dataset.position;
+document.querySelectorAll(".label").forEach((label) => {
+    label.addEventListener("click", () => {
+        info.textContent = label.textContent + ": " + label.dataset.info;
+        model.cameraTarget = label.dataset.position;
     })
 });
 
-document.querySelectorAll(".pohled").forEach((tlacitko) => {
-    tlacitko.addEventListener("click", () => {
-        model.cameraOrbit = tlacitko.dataset.orbit;
-        model.cameraTarget = tlacitko.dataset.target;
+document.querySelectorAll(".view").forEach((button) => {
+    button.addEventListener("click", () => {
+        model.cameraOrbit = button.dataset.orbit;
+        model.cameraTarget = button.dataset.target;
     });
 });
 
-const otaceni = document.querySelector("#otaceni");
+const autoRotate = document.querySelector("#auto-rotate");
 
-otaceni.addEventListener("click", () => {
+autoRotate.addEventListener("click", () => {
     model.autoRotate = !model.autoRotate;
-    otaceni.textContent = model.autoRotate ? "Zastavit otáčení" : "Spustit otáčení";
+    autoRotate.textContent = model.autoRotate ? "Zastavit otáčení" : "Spustit otáčení";
 });

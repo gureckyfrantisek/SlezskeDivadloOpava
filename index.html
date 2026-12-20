@@ -24,27 +24,30 @@
 
     <h2 class="center">Prohlídka modelu</h2>
     <model-viewer
-        id="kostel"
-        alt="Kostel sv. Bartoloměje ve Frymburku"
-        src="assets/kostel.glb"
+        id="model"
+        alt="Slezské divadlo Opava"
+        src="assets/DivadloOpava.glb"
         shadow-intensity="1"
         camera-controls
         touch-action="pan-y"
-        auto-rotate
         camera-orbit="35deg 75deg auto"
         ar
         ar-modes="webxr scene-viewer quick-look"
     >
-        <button class="popisek" slot="hotspot-vez" data-position="5.7m 36.7m -4.5m" data-info="Věž byla přestavěna roku 1870. Je nejvyšším bodem kostela i celého náměstí.">Věž</button>
-        <button class="popisek" slot="hotspot-presbytar" data-position="11.9m 16.8m 9.6m" data-info="Presbytář je východní část kostela s hlavním oltářem.">Presbytář</button>
-        <button class="popisek" slot="hotspot-lod" data-position="-9.7m 19.5m -0.6m" data-info="Loď je hlavní prostor kostela pro věřící." info>Loď</button>
+        <button class="label" slot="hotspot-main-entrance" data-position="40.0m 0.2m -2.3m" data-info="Hlavní vchod do divadla je od Horního náměstí.">Hlavní vchod</button>
+        <button class="label" slot="hotspot-historic-building" data-position="12.38m 15.70m -0.38m" data-info="Historická budova ve které byl již 1. 10. 1805 zahájen divadelní provoz.">Historická budova</button>
+        <button class="label" slot="hotspot-managing-building" data-position="-19.58m 11.20m -0.18m" data-info="V administrativní budově sídlí vedení divadla, ekonomické oddělení a pokladna." info>Administrativní budova</button>
+        <button class="label" slot="hotspot-coffee-shop" data-position="-43.49m 5.20m -0.65m" data-info="Kavárna u divadla je příjemné místo k posezení před představením i po něm." info>Kavárna</button>
     </model-viewer>
 
     <p class="center">
-        <button class="pohled" data-orbit="35deg 75deg auto" data-target="auto auto auto">Celek</button>
-        <button class="pohled" data-orbit="20deg 70deg 35m" data-target="5.7m 30m -4.5m">Věž</button>
-        <button class="pohled" data-orbit="0deg 25deg auto" data-target="auto auto auto">Shora</button>
-        <button id="otaceni">Zastavit otáčení</button>
+        <button class="view" data-orbit="35deg 75deg auto" data-target="auto auto auto">Celek</button>
+        <button class="view" data-orbit="0deg 10deg auto" data-target="auto auto auto">Shora</button>
+        <button class="view" data-orbit="90deg 80deg 15m" data-target="40.0m 0.2m -2.3m">Hlavní vchod</button>
+        <button class="view" data-orbit="135deg 60deg 50m" data-target="12.38m 8.70m -0.38m">Historická budova</button>
+        <button class="view" data-orbit="45deg 70deg 35m" data-target="-19.58m 11.20m -0.18m">Administrativní budova</button>
+        <button class="view" data-orbit="270deg 70deg 35m" data-target="-43.49m 5.20m -0.65m">Kavárna</button>
+        <button id="auto-rotate">Spustit otáčení</button>
     </p>
 
     <p id="info">Klikněte na popisek v modelu.</p>
