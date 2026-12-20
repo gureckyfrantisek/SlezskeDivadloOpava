@@ -1,0 +1,63 @@
+body {
+    background: #82dcff;
+    background: linear-gradient(90deg,rgba(130, 220, 255, 0.7) 0%, rgba(130, 220, 255, 0.5) 50%, rgba(130, 220, 255, 0.7) 100%);
+}
+
+h1, h2, p, ul, button {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    background-color: rgba(58, 203, 255, 0.75);
+    border: 1px solid #156570;
+    border-radius: 4px;
+    padding: 2px 6px;
+    margin: 1vh;
+    cursor: pointer;
+}
+
+.link {
+    font-size: x-large;
+}
+
+#image-section {
+    margin: auto;
+    padding: 2vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+img {
+    max-width: 30%;
+    box-shadow: .25vh .25vh .125vh #414141;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+img:hover {
+    box-shadow: .75vh .75vh .5vh #636363;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  #image-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 2vh;
+  }
+
+  img {
+    max-width: 80%;
+  }
+}
+
+model-viewer {
+    width: 50%;
+    height: 50vh;
+    display: block;
+    margin: 0 auto;
+}

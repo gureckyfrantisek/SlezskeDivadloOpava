@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    background: #82dcff;
+    background: linear-gradient(90deg,rgba(130, 220, 255, 0.7) 0%, rgba(130, 220, 255, 0.5) 50%, rgba(130, 220, 255, 0.7) 100%);
+}
+
+h1, h2, p, ul, button {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    background-color: rgba(58, 203, 255, 0.75);
+    border: 1px solid #156570;
+    border-radius: 4px;
+    padding: 2px 6px;
+    margin: 1vh;
+    cursor: pointer;
+}
+
+.link {
+    font-size: x-large;
+}
+
+header {
+    margin: auto;
+    padding: 2vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Panorama */
+#viewer {
+    width: 100%;
+    height: calc(100vh - 54px);
+}
+
+.marker {
+    display: block;
+    width: 28px;
+    height: 28px;
+    border: 3px solid white;
+    border-radius: 50%;
+    background: #82ffff;
+    color: #1f2a2e;
+    font: bold 16px/28px Georgia, serif;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.znacka {
+    display: block;
+    width: 28px;
+    height: 28px;
+    border: 3px solid white;
+    border-radius: 50%;
+    background: #f0ab00;
+    color: #1f2a2e;
+    font: bold 16px/28px Georgia, serif;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
