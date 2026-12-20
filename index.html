@@ -68,7 +68,7 @@
         <button class="label" slot="hotspot-coffee-shop" data-position="-43.49m 5.20m -0.65m" data-info="Kavárna u divadla je příjemné místo k posezení před představením i po něm." info>Kavárna</button>
     </model-viewer>
 
-    <p class="center">
+    <p class="controls">
         <button class="view" data-orbit="35deg 75deg auto" data-target="auto auto auto">Celek</button>
         <button class="view" data-orbit="0deg 10deg auto" data-target="auto auto auto">Shora</button>
         <button class="view" data-orbit="90deg 80deg 15m" data-target="40.0m 0.2m -2.3m">Hlavní vchod</button>
@@ -93,6 +93,27 @@
             Přejít na <b>virtuální prohlídku</b>.
         </button>
     </div>
+
+    <button id="sources-btn">
+        Zdroje
+    </button>
+
+    <dialog id="sources">
+        <div class="dialog-content">
+            <button class="close" aria-label="Zavřít">×</button>
+            <h2>Zdroje:</h2>
+            <ul>
+                <li><a href="https://www.slezskedivadlo.cz/p/historie-slezskeho-divadla" target="_blank">Slezské divadlo Opava</a></li>
+                <li><a href="https://opavske-slezsko.cz/vylety/slezske-divadlo-opava" target="_blank">Web Opavské Slezsko</a></li>
+                <li><a href="https://pamatkovykatalog.cz/slezske-divadlo-12701214" target="_blank">Národní památkový ústav</a></li>
+                <li><a href="https://mapy.com/s/jogejosoze" target="_blank">Mapy.cz</a></li>
+                <li><a href="https://geoportal.cuzk.cz/(S(xlua13ekpcmmiflj5kgulng1))/Default.aspx?mode=TextMeta&side=zabaged&metadataID=CZ-CUZK-ZABAGED-VP&mapid=8&head_tab=sekce-02-gp&menu=241" target="_blank">ZABAGED</a></li>
+                <li><a href="https://geoportal.cuzk.cz/(S(xlua13ekpcmmiflj5kgulng1))/Default.aspx?mode=TextMeta&side=vyskopis&metadataID=CZ-CUZK-DMR5G-V&head_tab=sekce-02-gp&menu=302" target="_blank">DMR 5G</a></li>
+                <li><a href="https://geoportal.cuzk.cz/(S(xlua13ekpcmmiflj5kgulng1))/Default.aspx?mode=TextMeta&side=vyskopis&metadataID=CZ-CUZK-DMPOK&head_tab=sekce-02-gp&menu=3032" target="_blank">DMPOK</a></li>
+                <li><a href="https://k155cvut.github.io/ydpd/assets/cviceni12/panorama/" target="_blank">Nástroj Panorama z 3D modelu</a></li>
+            </ul>
+        </div>
+    </dialog>
 
     <script src="script.js"></script>
 </body>

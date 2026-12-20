@@ -69,3 +69,74 @@ model-viewer {
     display: block;
     margin: 0 auto;
 }
+
+.controls {
+    width: 90%;
+    text-align: center;
+    text-wrap: balance;
+}
+
+#sources {
+    width: fit-content;
+    max-width: min(90vw, 600px);
+    max-height: 80vh;
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+    border: 1px solid #156570;
+    border-radius: 8px;
+    background: #e8f8ff;
+    box-shadow: 0 1vh 4vh rgba(0, 0, 0, 0.4);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+#sources[open] {
+    animation: pop 0.2s ease-out;
+}
+
+#sources::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(3px);
+}
+
+@keyframes pop {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+}
+
+.dialog-content {
+    padding: 3vh;
+}
+
+#sources ul {
+    width: auto;
+    margin: 0;
+    padding: 0 0 0 3vh;
+    font-size: large;
+}
+
+#sources h2 {
+    margin-top: 0;
+}
+
+#sources a {
+    overflow-wrap: anywhere;
+}
+
+.close {
+    float: right;
+    font-size: x-large;
+    line-height: 1;
+}
+
+html:has(dialog[open]) {
+    overflow: hidden;
+}
+
+#sources-btn {
+    position: relative;
+    float: right;
+}

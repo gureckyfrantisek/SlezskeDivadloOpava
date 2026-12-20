@@ -30,3 +30,13 @@ autoRotate.addEventListener("click", () => {
     model.autoRotate = !model.autoRotate;
     autoRotate.textContent = model.autoRotate ? "Zastavit otáčení" : "Spustit otáčení";
 });
+
+const sources = document.querySelector("#sources");
+
+document.querySelector("#sources-btn").addEventListener("click", () => sources.showModal());
+
+sources.querySelector(".close").addEventListener("click", () => sources.close());
+
+sources.addEventListener("click", (event) => {
+    if (event.target === sources) sources.close();
+});
