@@ -1,6 +1,6 @@
 body {
-    background: #82dcff;
-    background: linear-gradient(90deg,rgba(130, 220, 255, 0.7) 0%, rgba(130, 220, 255, 0.5) 50%, rgba(130, 220, 255, 0.7) 100%);
+    background: #AB1226;
+    background: linear-gradient(90deg, rgba(171, 18, 38, 0.9) 0%, rgba(247, 247, 247, 1) 20%, rgba(247, 247, 247, 1) 80%, rgba(171, 18, 38, 0.9) 100%);
 }
 
 h1, h2, p, ul, button {
@@ -19,8 +19,8 @@ p, ul {
 }
 
 button {
-    background-color: rgba(58, 203, 255, 0.75);
-    border: 1px solid #156570;
+    background-color: rgba(171, 18, 38, 0.75);
+    border: 1px solid #79202c;
     border-radius: 4px;
     padding: 2px 6px;
     margin: 1vh;
