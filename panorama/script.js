@@ -36,6 +36,15 @@ const stations = [
             { nodeId: "station2", position: { yaw: "328deg", pitch: "0deg" } },
             { nodeId: "station6", position: { yaw: "240deg", pitch: "0deg" } },
         ],
+        markers: [
+            {
+                id: "main_entrance",
+                position: { yaw: "296.3deg", pitch: "3deg" },
+                html: "<span class=\"marker\">i</span>",
+                anchor: "center center",
+                tooltip: "Hlavní vchod",
+            },
+        ],
     },
     {
         id: "station2",
@@ -59,6 +68,15 @@ const stations = [
             { nodeId: "station4", position: { yaw: "248deg", pitch: "0deg" } },
             { nodeId: "station5", position: { yaw: "198deg", pitch: "0deg" } },
         ],
+        markers: [
+            {
+                id: "cash_desk",
+                position: { yaw: "196deg", pitch: "-2deg" },
+                html: "<span class=\"marker\">i</span>",
+                anchor: "center center",
+                tooltip: "Pokladna",
+            },
+        ],
     },
     {
         id: "station4",
@@ -69,6 +87,15 @@ const stations = [
         links: [
             { nodeId: "station3", position: { yaw: "68deg", pitch: "0deg" } },
             { nodeId: "station5", position: { yaw: "151deg", pitch: "0deg" } },
+        ],
+        markers: [
+            {
+                id: "coffee_shop",
+                position: { yaw: "111deg", pitch: "-2deg" },
+                html: "<span class=\"marker\">i</span>",
+                anchor: "center center",
+                tooltip: "Kavárna u divadla",
+            },
         ],
     },
     {
@@ -81,6 +108,15 @@ const stations = [
             { nodeId: "station3", position: { yaw: "18deg", pitch: "0deg" } },
             { nodeId: "station4", position: { yaw: "331deg", pitch: "0deg" } },
             { nodeId: "station6", position: { yaw: "119deg", pitch: "0deg" } },
+        ],
+        markers: [
+            {
+                id: "employee_entrance",
+                position: { yaw: "18deg", pitch: "-2deg" },
+                html: "<span class=\"marker\">i</span>",
+                anchor: "center center",
+                tooltip: "Vstup pro zaměstnance",
+            },
         ],
     },
     {
