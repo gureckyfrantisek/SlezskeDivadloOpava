@@ -3,6 +3,7 @@ import { MarkersPlugin } from "@photo-sphere-viewer/markers-plugin";
 import { VirtualTourPlugin } from "@photo-sphere-viewer/virtual-tour-plugin";
 import { MapPlugin } from "@photo-sphere-viewer/map-plugin";
 import { CompassPlugin } from "@photo-sphere-viewer/compass-plugin";
+import { GalleryPlugin } from "@photo-sphere-viewer/gallery-plugin";
 
 const czech = {
     zoom: "Přiblížení",
@@ -29,7 +30,7 @@ const stations = [
         id: "station1",
         panorama: "../assets/panorama/station1.jpg",
         thumbnail: "../assets/panorama/station1_thumbnail.jpg",
-        name: "station1",
+        name: "Hlavní vchod",
         map: { x: 471, y: 292 },
         links: [
             { nodeId: "station2", position: { yaw: "328deg", pitch: "0deg" } },
@@ -40,7 +41,7 @@ const stations = [
         id: "station2",
         panorama: "../assets/panorama/station2.jpg",
         thumbnail: "../assets/panorama/station2_thumbnail.jpg",
-        name: "station2",
+        name: "Severní strana",
         map: { x: 420, y: 209 },
         links: [
             { nodeId: "station3", position: { yaw: "273deg", pitch: "0deg" } },
@@ -51,7 +52,7 @@ const stations = [
         id: "station3",
         panorama: "../assets/panorama/station3.jpg",
         thumbnail: "../assets/panorama/station3_thumbnail.jpg",
-        name: "station3",
+        name: "Pokladna",
         map: { x: 330, y: 205 },
         links: [
             { nodeId: "station2", position: { yaw: "93deg", pitch: "0deg" } },
@@ -63,7 +64,7 @@ const stations = [
         id: "station4",
         panorama: "../assets/panorama/station4.jpg",
         thumbnail: "../assets/panorama/station4_thumbnail.jpg",
-        name: "station4",
+        name: "Kavárna",
         map: { x: 288, y: 221 },
         links: [
             { nodeId: "station3", position: { yaw: "68deg", pitch: "0deg" } },
@@ -74,7 +75,7 @@ const stations = [
         id: "station5",
         panorama: "../assets/panorama/station5.jpg",
         thumbnail: "../assets/panorama/station5_thumbnail.jpg",
-        name: "station5",
+        name: "Vstup pro zaměstnance",
         map: { x: 311, y: 262 },
         links: [
             { nodeId: "station3", position: { yaw: "18deg", pitch: "0deg" } },
@@ -86,7 +87,7 @@ const stations = [
         id: "station6",
         panorama: "../assets/panorama/station6.jpg",
         thumbnail: "../assets/panorama/station6_thumbnail.jpg",
-        name: "station6",
+        name: "Jižní strana",
         map: { x: 418, y: 323 },
         links: [
             { nodeId: "station5", position: { yaw: "299deg", pitch: "0deg" } },
@@ -97,15 +98,26 @@ const stations = [
 
 const viewer = new Viewer({
     container: "viewer",
-    defaultPitch: "5deg",
-    defaultZoomLvl: 30,
-    navbar: ["zoom", "move", "markersList", "caption", "fullscreen"],
-    lang: { ...czech, markersList: "Seznam značek", map: "Mapa", mapMaximize: "Zvětšit",
+    defaultPitch: "10deg",
+    defaultYaw: "295deg",
+    defaultZoomLvl: 15,
+    navbar: ["zoom", "move", "gallery", "markersList", "caption", "fullscreen"],
+    lang: { ...czech, markersList: "Seznam značek", gallery: "Galerie", map: "Mapa", mapMaximize: "Zvětšit",
         mapMinimize: "Zmenšit", mapNorth: "Natočit k severu", mapReset: "Výchozí pohled" },
     plugins: [
         MarkersPlugin,
-        [MapPlugin, { size: "20vh", position: "bottom left", defaultZoom: 60 }],
-        [CompassPlugin, { size: "110px", position: "top right" }],
+        [MapPlugin, {
+            size: "20vh",
+            position: "bottom left",
+            defaultZoom: 60
+        }],
+        [CompassPlugin, {
+            size: "110px",
+            position: "top right"
+        }],
+        [GalleryPlugin, {
+            thumbnailSize: { width: 160, height: 80 },
+        }],
         [VirtualTourPlugin, {
             positionMode: "manual",
             renderMode: "3d",
