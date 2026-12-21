@@ -14,6 +14,7 @@ h1, h2, p, ul, button {
 }
 
 button {
+    color: #000;
     background-color: rgba(171, 18, 38, 0.75);
     border: 1px solid #79202c;
     border-radius: 4px;
@@ -25,8 +26,8 @@ button {
 .link {
     font-size: x-large;
     position: absolute;
-    x: 30px;
-    y: 30px;
+    top: 5px;
+    left: 5px;
     z-index: 2  ;
 }
 

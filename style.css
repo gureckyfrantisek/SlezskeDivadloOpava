@@ -19,6 +19,7 @@ p, ul {
 }
 
 button {
+    color: #000;
     background-color: rgba(171, 18, 38, 0.75);
     border: 1px solid #79202c;
     border-radius: 4px;

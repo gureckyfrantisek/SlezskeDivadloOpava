@@ -104,7 +104,7 @@ const viewer = new Viewer({
         mapMinimize: "Zmenšit", mapNorth: "Natočit k severu", mapReset: "Výchozí pohled" },
     plugins: [
         MarkersPlugin,
-        [MapPlugin, { size: "220px", position: "bottom left", defaultZoom: 60 }],
+        [MapPlugin, { size: "20vh", position: "bottom left", defaultZoom: 60 }],
         [CompassPlugin, { size: "110px", position: "top right" }],
         [VirtualTourPlugin, {
             positionMode: "manual",
