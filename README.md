@@ -19,6 +19,8 @@ Bohužel se mi nepodařilo, kromě [technických parametrů jevišť](https://ww
 
 Model jsem vytvářel s rovnou podstavou, což při osazení do reálného terénu, který je svažitý, způsobilo mírné obtíže. Na terén jsem však myslel již předem a vytvořil jsem modelu podezdívku, kterou má Divadlo i ve skutečnosti, tu poté stačilo pouze *extrudovat* pod povrch a model správně zapadl.
 
+Za snímky pro tvorbu textur patří díky hlavně mému bratrovi, který šel v nejchladnějších dnech roku snímkovat všechny druhy fasád Divadla, protože jsem sám nemohl.
+
 ### Podkladový terén
 Pomocí [Geoprohlížeče](https://ags.cuzk.gov.cz/geoprohlizec/) jsem exportoval vybraná data v rozsahu centra Opavy, abych mohl u panoramat v minimapě zobrazit okolí i při větším oddálení. Pro podkladový terén jsem pak použil čtverec o rozloze zhruba 500x500 metrů, protože nebylo Divadlo ve středu výřezu a bylo také otočeno pro zjednodušení procesu modelování, posunul jsem jej na správnou pozici manuálně.
 
@@ -29,6 +31,8 @@ Jako vzor jsem použil kód vytvořený na cvičení, který jsem pár jednoduch
 Ke zpracování byla AI využita v počátku práce při rešerši a výběru podkladů, objevil jsem tak například stránky NPÚ.
 
 Při modelování ani při přípravě podkladového terénu jsem AI nevyužil. Myslím si, že úpravami modelu tak, abych s ním byl plně spokojen a nebyl příliš generický, nebo naopak příliš detailní, bych strávil více času, než vlastním modelováním. Navíc jsem se chtěl práci se softwarem SketchUp naučit i sám do budoucna a odreagovat se od ostatních předmětů.
+
+AI jsem využil také k rychlejší tvorbě textur. Při velikosti modelu na webu nebyla potřeba bezchybná textura, takže mi stačilo, aby působila věrohodně. Oproti klasickému fotogrametrickému postupu se tím tvorba textur výrazně urychlila, za cenu menší detailnosti. Při větším přiblížení je patrná jistá zrnitost. Využit byl nástroj [MeshyAI](https://www.meshy.ai/).
 
 Vizualizaci na webu jsem připravil z drtivé většiny sám s [podklady ze cvičení](https://k155cvut.github.io/ydpd/cviceni/cviceni11/), AI jsem využil ke konci při finálních úpravách CSS pro responzivitu a správné navigaci při hostování na GitHub pages, nejvíc pak při zobrazení vyskakovacího okna (dialogu) se zdroji. Dialog jsem v HTML neznal, v minulosti jsem se snažil podobnou funkcionalitu napodobit divem a logikou v JavaScriptu.
 
