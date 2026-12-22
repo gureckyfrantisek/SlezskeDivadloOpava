@@ -3,6 +3,12 @@
 **155YDPD**\
 **Fakulta stavební ČVUT v Praze**
 
+## Výstupy
+ - GitHub Pages hostovaný [web](https://gureckyfrantisek.github.io/SlezskeDivadloOpava/)
+ - zdrojový kód v tomto repozitáři
+ - [model Divadla ve SketchUpu](assets/model/DivadloOpava.skp)
+ - pracovní postup ve formě tohoto README.md
+
 ## Volba objektu
 K modelování jsem si vybral Slezské divadlo v Opavě, protože z Opavy pocházím a mám k ní i k divadlu osobní vztah, jelikož v něm má sestra vystupovala jako malá.
 
